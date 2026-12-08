@@ -1,0 +1,6 @@
+{
+  "name": "Kadr",
+  "description": "Zamonaviy vizual hikoyalar, postlar, karusel galereyalar va jonli muloqot uchun ijtimoiy tarmoq platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
